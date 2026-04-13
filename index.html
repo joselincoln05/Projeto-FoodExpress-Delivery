@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FoodExpress Delivery - Inteligente e Rápido</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>FoodExpress <span>Delivery</span></h1>
+            <nav>
+                <ul>
+                    <li><a href="#cardapio">Cardápio</a></li>
+                    <li><a href="#rastreio">Rastrear Pedido</a></li>
+                    <li><a href="admin.html">Painel Admin</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section id="cardapio">
+            <h2>Nosso Cardápio</h2>
+            <div class="grid-cardapio" id="lista-cardapio">
+                <!-- Itens inseridos via JS -->
+            </div>
+        </section>
+
+        <section id="carrinho" class="carrinho-flutuante hidden">
+            <h3>Seu Pedido</h3>
+            <ul id="itens-carrinho"></ul>
+            <p>Total: R$ <span id="total-carrinho">0.00</span></p>
+            <button id="btn-finalizar" class="btn-primary">Finalizar Pedido</button>
+            <button id="btn-fechar-carrinho" class="btn-secondary">Fechar</button>
+        </section>
+
+        <section id="rastreio">
+            <h2>Acompanhe seu Pedido</h2>
+            <div class="form-rastreio">
+                <input type="text" id="id-pedido-rastreio" placeholder="Digite o ID do seu pedido">
+                <button id="btn-rastrear" class="btn-primary">Rastrear</button>
+            </div>
+            <div id="status-pedido" class="status-container hidden">
+                <p>Status: <strong id="texto-status">---</strong></p>
+                <div class="barra-progresso">
+                    <div id="progresso" class="progresso"></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 FoodExpress Delivery - Projeto Escolar Sprint</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
